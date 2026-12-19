@@ -5,3 +5,5 @@ mlflow_data/
 
 **/.terraform/
 *.tfstate*
+
+/docs
